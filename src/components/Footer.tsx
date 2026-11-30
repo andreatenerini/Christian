@@ -51,7 +51,7 @@ export function Footer({ nav, legali, impostazioni, contatti }: FooterProps) {
             />
             <div>
               <p className="text-lg font-light uppercase tracking-[0.18em] text-cream min-[360px]:text-xl">Americanitalia</p>
-              <p className="mt-1 whitespace-nowrap text-xs uppercase tracking-[0.18em] text-sage min-[360px]:tracking-[0.3em]">LLC · Orlando, Florida</p>
+              <p className="mt-1 whitespace-nowrap text-xs uppercase tracking-[0.18em] text-sage min-[360px]:tracking-[0.3em]">LLC · Maitland, Florida</p>
             </div>
           </div>
           <p className="mt-6 max-w-sm text-[15px] leading-relaxed text-cream/65">
